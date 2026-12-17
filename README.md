@@ -1,2 +1,5 @@
-# codeaibc-saniakhanswati-sania-jewels
-Sania Jewels by Sk Swati
+# Sania Jewels
+
+Built by **Sk Swati** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/saniakhanswati/sania-jewels/

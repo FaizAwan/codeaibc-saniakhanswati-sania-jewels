@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop All Jewellery | Aurelia Jewels</title>
+<meta name="description" content="Browse handcrafted necklaces, earrings, rings, bangles and bridal sets. Filter by category and price. Cash on delivery across Pakistan.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://aureliajewels.pk/shop">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-shop">
+
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <a href="index.html" class="logo" aria-label="Aurelia Jewels home">Aurelia<span>Jewels</span></a>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="shop.html" class="active">Shop</a>
+      <a href="shop.html?cat=bridal">Bridal</a>
+      <a href="shop.html?cat=necklaces">Necklaces</a>
+      <a href="shop.html?cat=earrings">Earrings</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a href="cart.html" class="cart-link" aria-label="Shopping cart">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 7h12l1.5 13H4.5L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="section">
+  <div class="container">
+    <p class="section-eyebrow">The Boutique</p>
+    <h1 class="section-title">Shop All Jewellery</h1>
+
+    <form class="shop-toolbar" id="shopToolbar" role="search" onsubmit="return false;">
+      <div class="field field-search">
+        <label class="sr-only" for="searchInput">Search jewellery</label>
+        <input type="search" id="searchInput" placeholder="Search jewellery…">
+      </div>
+      <div class="field">
+        <label for="categoryFilter">Category</label>
+        <select id="categoryFilter">
+          <option value="all">All Categories</option>
+          <option value="bridal">Bridal</option>
+          <option value="necklaces">Necklaces</option>
+          <option value="earrings">Earrings</option>
+          <option value="rings">Rings</option>
+          <option value="bangles">Bangles</option>
+          <option value="everyday">Everyday Wear</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="priceFilter">Max Price (PKR)</label>
+        <select id="priceFilter">
+          <option value="all">Any Price</option>
+          <option value="3000">Under 3,000</option>
+          <option value="6000">Under 6,000</option>
+          <option value="12000">Under 12,000</option>
+          <option value="25000">Under 25,000</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="sortFilter">Sort</label>
+        <select id="sortFilter">
+          <option value="featured">Featured</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="name">Name A–Z</option>
+        </select>
+      </div>
+    </form>
+
+    <p class="results-info" id="resultsInfo" role="status" aria-live="polite"></p>
+    <div class="products-grid" id="shopGrid"></div>
+    <div class="empty-state" id="emptyState" hidden>
+      <h2>No pieces found</h2>
+      <p>Try a different search or clear your filters.</p>
+      <button class="btn btn-outline" id="clearFilters">Clear Filters</button>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-bottom-only">
+    <p>© 2025 Aurelia Jewels. All rights reserved. · <a href="index.html#contact">Contact</a> · <a href="cart.html">Cart</a></p>
+  </div>
+</footer>
+
+<a href="https://wa.me/923001234567" class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.7 15L2 22l5.2-1.3A10 10 0 1 0 12 2zm5 13.6c-.2.7-1.2 1.3-1.8 1.4-.5.1-1.1.1-1.8-.1a12 12 0 0 1-5.6-4.9c-.5-.9-.8-1.8-.5-2.6.2-.5.7-1.1 1.1-1.2.3-.1.7 0 .9.4l.7 1.3c.1.3.1.5-.1.8l-.4.5c-.1.2-.2.4 0 .7.5.9 1.6 1.9 2.5 2.3.3.1.5.1.7-.1l.5-.6c.2-.2.4-.3.7-.2l1.4.6c.4.2.6.5.5.9z"/></svg>
+</a>
+
+<script src="js/data.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/shop.js"></script>
+</body>
+</html>
